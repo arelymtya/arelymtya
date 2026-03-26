@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Formurario- Arley Montoya-601</title>
+</head>
+<body>
+
+	<h1>formularios</h1>
+	<h2>por: Arely Montoya 601</h2>
+	<p>Los formularios son campos
+	que permiten capturar
+informacion por parte del usuario que permitira
+a nuestro sitio interactuar.</p>
+<hr>
+<h3> Este es un ejemplo de
+formulario:</h3>
+
+<form>
+	<label>Nombre:</label>
+	<input type="text" name="nombre" maxlength="100" placeholder="Nombre Completo" required>
+
+	<br>
+	<label>Correo Electronico:</label>
+	<input type="email" name="correo" placeholder="escribe correo" required>
+
+	<br>
+
+	<label>Contraseña</label>
+	<input type="password" name="pass" placeholder="Minimo 8 caracteres" minlength="8" required>
+	<br>
+	<label>Fecha de nacimiento</label>
+	<input type="date" name="Fecha" required>
+	<br>
+	<label>Nacionalidad</label>
+	<select>
+		<option selected disabled>Selecciona un pais</option>
+		<option>Mexico</option>
+		<option>Estados Unidos</option>
+		<option>España</option>
+		<option>china</option>
+		<option>Hong Kong</option>
+		<option>Rusia</option>
+		<option>Japon</option>
+		<option>Peru</option>
+		<option>Argentina</option>
+		<option>Brazil</option>
+    </select>
+    <br>
+    <label>Escoge tus pasatiempos</label>
+    <br>
+    <input type="checkbox" name="pasatiempos"> Leer <br>
+    <input type="checkbox" name="pasatiempos"> Escuchar Musica <br>
+    <input type="checkbox" name="pasatiempos"> Dibujar <br>
+    <input type="checkbox" name="pasatiempos"> Cantar <br>
+    <input type="checkbox" name="pasatiempos"> Practicar deporte <br>
+    <input type="checkbox" name="pasatiempos"> pintar <br>
+    <input type="checkbox" name="pasatiempos"> Cocinar <br>
+    <br>
+
+    <label>Genero:</label>
+    <input type="radio" name="sexo"> Hombre
+    <input type="radio" name="sexo"> Mujer 
+    <input type="radio" name="sexo"> Prefiero no decirlo
+
+    <br>
+    <label>Sube tu fotografia</label>
+    <input type="file" name="Archivo" required>
+    <br>
+    <label>Escribe tu mensaje:</label> <br>
+    <textarea placeholder="Deja tu mensaje"></textarea>
+
+
+
+	<br>
+	<br>
+	<input type="submit" name="boton" value="Contacta al 601">
+	<input type="reset" name="Borrar" value="Borrar campos">
+
+
+	<a href="../index.html">regresar a inicio</a>
+	
+
+
+
+
+</form>
+
+</body>
+</html>
